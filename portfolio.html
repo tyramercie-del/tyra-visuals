@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tyrah Visuals</title>
+    <style>
+body {
+    background-color: #17152B;
+color: #FFFFFF;
+font-family: Arial, sans-serif;
+text-align: center;
+padding: 60px 40px;
+}
+h1 {
+    color: #FF8B6A;
+    font-size: 56px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    text-shadow: 2px 3px 8px rgba(255, 139, 106, 0.3);
+}
+h2 {
+    color: #8B80F9;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+section {
+    margin: 60px auto;
+    padding: 30px;
+    border-radius: 20px;
+    background-color: #25213F;
+    max-width: 800px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+}
+p {
+    color: #D5D2E5;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+    max-width: 700px;
+margin-left: auto;
+margin-right: auto;
+}
+    a {
+    display: inline-block;
+    background-color: #FF8B6A;
+    color: #17152B;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 30px;
+}
+a:hover {
+    background-color: #FFD166;
+    transition: 0.3s;
+}
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+.service-card {
+    background-color: #25213F;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+.service-card h3 {
+    color: #FF8B6A;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+.project-card img {
+    width: 100%;
+    border-radius: 15px;
+    display: block;
+}
+.project-card h3 {
+    color: #FF8B6A;
+    font-size: 24px;
+    margin-top: 20px;
+}
+.project-card p {
+    color: #D5D2E5;
+    font-size: 16px;
+    line-height: 1.6;
+}
+.project-card {
+    background-color: #302A50;
+    padding: 25px;
+    border-radius: 20px;
+    margin-top: 30px;
+    transition: 0.3s;
+}
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+}
+.logo-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 25px;
+}
+.logo-gallery img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+    background-color: #FFFFFF;
+    padding: 10px;
+    border-radius: 12px;
+}
+.logo-gallery img:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+.graphic-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.graphic-gallery img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    background-color: #FFFFFF;
+    padding: 10px;
+    border-radius: 12px;
+}
+.graphic-gallery img:hover {
+    transform: scale(1.04);
+    transition: 0.3s;
+}
+@media (max-width: 600px) {
+    body {
+        padding: 30px 15px;
+    }
+
+    h1 {
+        font-size: 38px;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+
+    .services-container {
+        grid-template-columns: 1fr;
+    }
+
+    .graphic-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .logo-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 20px;
+    }
+}
+nav {
+    background-color: #25213F;
+    padding: 18px;
+    border-radius: 30px;
+    margin-bottom: 40px;
+}
+
+nav a {
+    background-color: transparent;
+    color: #FFFFFF;
+    font-size: 16px;
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 20px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background-color: #FF8B6A;
+    color: #17152B;
+}
+footer {
+    background-color: #25213F;
+    padding: 30px;
+    margin-top: 60px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+footer h3 {
+    color: #FF8B6A;
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #D5D2E5;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+</style>
+</head>
+<body>
+    <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="portfolio.html" class="active">Portfolio</a>
+    <a href="contact.html">Contact</a>
+</nav>
+    <header>
+    <h1>Tyrah Visuals</h1>
+
+<section id="portfolio">
+    <h2>Selected Works</h2>
+    <p>A showcase of creative ideas brought to life through design, strategy and visual storytelling.</p>
+    <div class="project-card">
+    <img src="library.png" alt="Library Management System UI/UX Design">
+    <h3>Library Management System</h3>
+<p>UI/UX Design · Figma</p>
+<p>A digital library experience designed to make library management and access to resources easier.</p>
+<a href="https://www.figma.com/design/XcoUSuvZsu35OZSsBXo94O/FINAL-MILESTONE-PROJECT--LIBRARY-MANAGEMENT-SYSTEM--UI-UX?node-id=196-389&t=NfyvajK3Vv1mMUcq-1" target="_blank">View Project →</a>
+</div>
+<div class="project-card">
+    <h3>Logo Design</h3>
+    <p>Creative logo designs developed to give brands a unique and memorable identity.</p>
+
+    <div class="logo-gallery">
+    <img src="DWB.png" alt="DWB Logo">
+    <img src="DWLogo.png" alt="Destiny World Logo">
+    <img src="TMLogo.png" alt="TM Logo">
+    </div>
+    <div class="project-card">
+    <h3>Graphic Design & Visual Communication</h3>
+    <p>A collection of creative designs crafted to communicate ideas, capture attention and bring brands to life.</p>
+    <div class="graphic-gallery">
+        <img src="Farm.png" alt="Farm Graphic Design">
+        <img src="Flyer.png" alt="Flyer Design">
+        <img src="HibSticker.png" alt="HibSticker Sticker Design">
+        <img src="LinkedIn (1).PNG" alt="LinkedIn Graphic Design">
+        <img src="SALE.png" alt="Sale Graphic Design">
+        <img src="Wed Invitation.png" alt="Wedding Invitation Design">
+        </div>
+        </div>
+</div>
+</div>
+</section>
+<footer>
+    <h3>Tyra Visuals</h3>
+    <p>Creative designs that bring ideas to life.</p>
+    <p>© 2026 Tyra Visuals. All Rights Reserved.</p>
+</footer>
+</body>
+</html>
